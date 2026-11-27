@@ -1,0 +1,8 @@
+{
+  "installer": "TARS-UPDATE-3.9.16-RC.run",
+  "size": 7882774,
+  "sha256": "97c6c2524edb4deda8cb80ead440a46019ebc1ac672a97992027ab27e19db771",
+  "payload_sha256": "7d114ea03e1dc0f9586b4c9554420ffffbb5acb4d9fabbd65da983f20792abd9",
+  "payload_files": 355,
+  "source_files": 353
+}
